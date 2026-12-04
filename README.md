@@ -1,5 +1,5 @@
 # Urnik STPŠ
-
+Vibe-codan urnik ki ga jaz uporabljam ker je to hitreje odpreti.
 Namizna aplikacija za Windows, ki prikazuje tedenski urnik [STPŠ Trbovlje](https://www.stps-trbovlje.si/urniki/)
 — za **vse oddelke**, skupaj z **nadomeščanji**, **zaposlitvami** in **odpadlimi urami**.
 
